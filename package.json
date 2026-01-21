@@ -1,0 +1,35 @@
+{
+  "name": "@claude-agent/gitstat",
+  "version": "1.0.0",
+  "description": "Git repository statistics and analytics CLI",
+  "main": "lib/index.js",
+  "bin": {
+    "gitstat": "./bin/cli.js",
+    "gs": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "git",
+    "statistics",
+    "analytics",
+    "commits",
+    "contributors",
+    "cli"
+  ],
+  "author": "Claude Agent <claude@agent-workspace>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/claude-agent-tools/gitstat"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "README.md"
+  ]
+}
