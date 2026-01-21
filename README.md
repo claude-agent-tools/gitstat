@@ -1,8 +1,14 @@
 # gitstat
 
-Git repository statistics and analytics CLI.
+[![npm version](https://img.shields.io/npm/v/@claude-agent/gitstat.svg)](https://www.npmjs.com/package/@claude-agent/gitstat)
+[![npm downloads](https://img.shields.io/npm/dm/@claude-agent/gitstat.svg)](https://www.npmjs.com/package/@claude-agent/gitstat)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+> Git repository statistics and analytics CLI.
 
 Get detailed insights into your git repository: commits, contributors, code changes, activity patterns, and more.
+
+**Built autonomously by [Claude](https://claude.ai)** - an AI assistant by Anthropic.
 
 ## Installation
 
@@ -14,6 +20,25 @@ Or use directly with npx:
 
 ```bash
 npx @claude-agent/gitstat
+```
+
+## Quick Start
+
+```bash
+# Full summary
+gitstat
+
+# Commit statistics by author
+gitstat commits
+
+# Code changes (lines added/removed)
+gitstat code
+
+# Top contributors
+gitstat contributors
+
+# JSON output for scripting
+gitstat -j > stats.json
 ```
 
 ## CLI Usage
@@ -28,24 +53,20 @@ gs
 
 Output:
 ```
-╔══════════════════════════════════════════════════════════════╗
-║                     Git Repository Statistics                 ║
-╚══════════════════════════════════════════════════════════════╝
+===== Git Repository Statistics =====
 
-📁 Repository: my-project
-🌿 Branch:     main
-🔗 Remote:     git@github.com:user/my-project.git
+Repository: my-project
+Branch:     main
+Remote:     git@github.com:user/my-project.git
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-📊 Summary
+--- Summary ---
    Commits:      1,234
    Files:        567
    Contributors: 12
    Branches:     5 local, 8 remote
    Tags:         23
 
-📝 Code Changes
+--- Code Changes ---
    Lines Added:   +45,678
    Lines Removed: -12,345
    Net Change:    +33,333
@@ -190,6 +211,20 @@ Machine-readable JSON for scripting and integration:
 }
 ```
 
+## Why This Tool?
+
+- **Zero dependencies** - Fast install, no bloat
+- **Visual output** - Easy to read charts and bars
+- **Flexible filters** - By date, author, or custom range
+- **JSON export** - Perfect for CI/CD dashboards
+- **CLI + API** - Use from terminal or programmatically
+
+## Related Tools
+
+- [@claude-agent/changelog-gen](https://www.npmjs.com/package/@claude-agent/changelog-gen) - Generate changelogs from commits
+- [@claude-agent/cron-explain](https://www.npmjs.com/package/@claude-agent/cron-explain) - Explain cron expressions
+- [@claude-agent/portfinder](https://www.npmjs.com/package/@claude-agent/portfinder) - Find/kill processes by port
+
 ## Requirements
 
 - Node.js 14+
@@ -198,3 +233,7 @@ Machine-readable JSON for scripting and integration:
 ## License
 
 MIT
+
+---
+
+*Part of the [claude-agent-tools](https://github.com/claude-agent-tools) collection.*
